@@ -1,0 +1,328 @@
+=== Experiment 134 ===
+Started : 2026-05-22T19:55:10.986717
+Params  : {"num-clients": 5, "alpha": 0.01, "learning-rate": 0.01, "local-epochs": 2, "num-server-rounds": 20, "batch-size": 512, "fraction-evaluate": 0.5}
+Toml    : /home/witcheredd/Documents/diplom/hypercube/configs/run_134/pyproject.toml
+============================================================
+
+
+🌸 Heads up from Flower!
+
+We detected legacy usage of this command that relies on connection
+settings from your pyproject.toml.
+
+Flower will migrate any relevant settings to the new Flower config.
+
+Learn more: https://flower.ai/docs/framework/ref-flower-configuration.html
+
+✅ Migration completed successfully!
+
+Migrated SuperLink connections:
+  local-simulation-gpu (default)
+[92mINFO [0m:      Starting FedAvg strategy:
+[92mINFO [0m:      	├── Number of rounds: 20
+[92mINFO [0m:      	├── ArrayRecord (1.35 MB)
+[92mINFO [0m:      	├── ConfigRecord (train): {'lr': 0.01}
+[92mINFO [0m:      	├── ConfigRecord (evaluate): (empty!)
+[92mINFO [0m:      	├──> Sampling:
+[92mINFO [0m:      	│	├──Fraction: train (1.00) | evaluate ( 0.50)
+[92mINFO [0m:      	│	├──Minimum nodes: train (2) | evaluate (2)
+[92mINFO [0m:      	│	└──Minimum available nodes: 2
+[92mINFO [0m:      	└──> Keys in records:
+[92mINFO [0m:      		├── Weighted by: 'num-examples'
+[92mINFO [0m:      		├── ArrayRecord key: 'arrays'
+[92mINFO [0m:      		└── ConfigRecord key: 'config'
+[92mINFO [0m:      
+/home/witcheredd/Documents/diplom/venv/lib/python3.12/site-packages/ray/_private/worker.py:2051: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+[92mINFO [0m:      Initial global evaluation results: {'accuracy': 0.02446808510638298, 'loss': 3.85095722496915}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[36m(ClientAppActor pid=234341)[0m /home/witcheredd/Documents/diplom/quickstart-pytorch/pytorchexample/task.py:172: DeprecationWarning: __array__ implementation doesn't accept a copy keyword, so passing copy=False failed. __array__ must implement 'dtype' and 'copy' keyword arguments. To learn more, see the migration guide https://numpy.org/devdocs/numpy_2_0_migration_guide.html#adapting-to-changes-in-the-copy-keyword
+[36m(ClientAppActor pid=234341)[0m   labels = np.array(dataset.targets)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 1.7054301329735235}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 3.441197904380592, 'eval_acc': 0.1427127659574468}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.1427127659574468, 'loss': 3.4410019196620603}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.980913713397401}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 3.213207096666903, 'eval_acc': 0.19952127659574467}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.19952127659574467, 'loss': 3.213058142434983}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.5250392652032736}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 2.356317455704148, 'eval_acc': 0.31170212765957445}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.31170212765957445, 'loss': 2.3561441817251194}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.32655458849420055}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 1.6909667994524982, 'eval_acc': 0.5060106382978723}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.5060106382978723, 'loss': 1.691214427656057}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.2527722732169939}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[36m(pid=gcs_server)[0m [2026-05-22 19:55:43,317 E 233524 233524] (gcs_server) gcs_server.cc:302: Failed to establish connection to the event+metrics exporter agent. Events and metrics will not be exported. Exporter agent status: RpcError: Running out of retries to initialize the metrics agent. rpc_code: 14
+[36m(ClientAppActor pid=234344)[0m /home/witcheredd/Documents/diplom/quickstart-pytorch/pytorchexample/task.py:172: DeprecationWarning: __array__ implementation doesn't accept a copy keyword, so passing copy=False failed. __array__ must implement 'dtype' and 'copy' keyword arguments. To learn more, see the migration guide https://numpy.org/devdocs/numpy_2_0_migration_guide.html#adapting-to-changes-in-the-copy-keyword[32m [repeated 4x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+[36m(ClientAppActor pid=234344)[0m   labels = np.array(dataset.targets)[32m [repeated 4x across cluster][0m
+[33m(raylet)[0m [2026-05-22 19:55:43,800 E 233645 233645] (raylet) main.cc:975: Failed to establish connection to the metrics exporter agent. Metrics will not be exported. Exporter agent status: RpcError: Running out of retries to initialize the metrics agent. rpc_code: 14
+[2026-05-22 19:55:44,268 E 233480 233706] core_worker_process.cc:825: Failed to establish connection to the metrics exporter agent. Metrics will not be exported. Exporter agent status: RpcError: Running out of retries to initialize the metrics agent. rpc_code: 14
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 1.912083980199453, 'eval_acc': 0.4498936170212766}
+[92mINFO [0m:      Global evaluation
+[36m(ClientAppActor pid=234339)[0m [2026-05-22 19:55:44,660 E 234339 234487] core_worker_process.cc:825: Failed to establish connection to the metrics exporter agent. Metrics will not be exported. Exporter agent status: RpcError: Running out of retries to initialize the metrics agent. rpc_code: 14
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.4498936170212766, 'loss': 1.9118060554776872}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 6/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22874911803564324}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 1.5796373277097135, 'eval_acc': 0.5232978723404256}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.5232978723404256, 'loss': 1.5804117634182884}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 7/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.20166233664183666}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 1.5923922384107434, 'eval_acc': 0.5379787234042553}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.5379787234042553, 'loss': 1.5922699907199056}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 8/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.18664664349630805}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 1.196845073957701, 'eval_acc': 0.6230851063829788}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.6230851063829788, 'loss': 1.1970991820705181}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 9/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.16451553983513156}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 1.2166688248917863, 'eval_acc': 0.6306382978723404}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.6306382978723404, 'loss': 1.2165481354914556}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 10/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.15665602419348468}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 0.9797943975474384, 'eval_acc': 0.699468085106383}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.699468085106383, 'loss': 0.9800258270737265}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 11/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.14238726970638244}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 1.1230550456691433, 'eval_acc': 0.6620212765957447}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.6620212765957447, 'loss': 1.1228824975539227}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 12/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.14002993134500147}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 0.9833497888333088, 'eval_acc': 0.7048936170212766}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.7048936170212766, 'loss': 0.9836205917150795}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 13/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.1314235248993753}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 1.0997019941742356, 'eval_acc': 0.6625}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.6625, 'loss': 1.0995463696466823}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 14/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.1303156416776917}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 0.9396798884546435, 'eval_acc': 0.714627659574468}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.714627659574468, 'loss': 0.940043107587464}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 15/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.12179122712062586}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 0.9917112524444992, 'eval_acc': 0.6955851063829788}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.6955851063829788, 'loss': 0.9916002340868216}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 16/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.12040004240904847}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 0.8299182057380676, 'eval_acc': 0.7470212765957447}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.7470212765957447, 'loss': 0.8302810796264077}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 17/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.11190227069789495}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 0.873934409102878, 'eval_acc': 0.7289893617021277}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.7289893617021277, 'loss': 0.8738273698456434}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 18/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.11085146842728505}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 0.7508516472739142, 'eval_acc': 0.7628191489361702}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.7628191489361702, 'loss': 0.7511415655921105}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 19/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.10376012941718005}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 0.8186683960863061, 'eval_acc': 0.7371808510638298}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.7371808510638298, 'loss': 0.8185689684485091}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 20/20]
+[92mINFO [0m:      configure_train: Sampled 5 nodes (out of 5)
+[92mINFO [0m:      aggregate_train: Received 5 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.10365361433990065}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 5)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'eval_loss': 0.7221073572700089, 'eval_acc': 0.768563829787234}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.768563829787234, 'loss': 0.7223949221526684}
+[92mINFO [0m:      
+[92mINFO [0m:      Strategy execution finished in 117.23s
+[92mINFO [0m:      
+[92mINFO [0m:      Final results:
+[92mINFO [0m:      
+[92mINFO [0m:      	Global Arrays:
+[92mINFO [0m:      		ArrayRecord (1.350 MB)
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Train Metrics:
+[92mINFO [0m:      	{ 1: {'train_loss': '1.7054e+00'},
+[92mINFO [0m:      	  2: {'train_loss': '9.8091e-01'},
+[92mINFO [0m:      	  3: {'train_loss': '5.2504e-01'},
+[92mINFO [0m:      	  4: {'train_loss': '3.2655e-01'},
+[92mINFO [0m:      	  5: {'train_loss': '2.5277e-01'},
+[92mINFO [0m:      	  6: {'train_loss': '2.2875e-01'},
+[92mINFO [0m:      	  7: {'train_loss': '2.0166e-01'},
+[92mINFO [0m:      	  8: {'train_loss': '1.8665e-01'},
+[92mINFO [0m:      	  9: {'train_loss': '1.6452e-01'},
+[92mINFO [0m:      	  10: {'train_loss': '1.5666e-01'},
+[92mINFO [0m:      	  11: {'train_loss': '1.4239e-01'},
+[92mINFO [0m:      	  12: {'train_loss': '1.4003e-01'},
+[92mINFO [0m:      	  13: {'train_loss': '1.3142e-01'},
+[92mINFO [0m:      	  14: {'train_loss': '1.3032e-01'},
+[92mINFO [0m:      	  15: {'train_loss': '1.2179e-01'},
+[92mINFO [0m:      	  16: {'train_loss': '1.2040e-01'},
+[92mINFO [0m:      	  17: {'train_loss': '1.1190e-01'},
+[92mINFO [0m:      	  18: {'train_loss': '1.1085e-01'},
+[92mINFO [0m:      	  19: {'train_loss': '1.0376e-01'},
+[92mINFO [0m:      	  20: {'train_loss': '1.0365e-01'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 1: {'eval_acc': '1.4271e-01', 'eval_loss': '3.4412e+00'},
+[92mINFO [0m:      	  2: {'eval_acc': '1.9952e-01', 'eval_loss': '3.2132e+00'},
+[92mINFO [0m:      	  3: {'eval_acc': '3.1170e-01', 'eval_loss': '2.3563e+00'},
+[92mINFO [0m:      	  4: {'eval_acc': '5.0601e-01', 'eval_loss': '1.6910e+00'},
+[92mINFO [0m:      	  5: {'eval_acc': '4.4989e-01', 'eval_loss': '1.9121e+00'},
+[92mINFO [0m:      	  6: {'eval_acc': '5.2330e-01', 'eval_loss': '1.5796e+00'},
+[92mINFO [0m:      	  7: {'eval_acc': '5.3798e-01', 'eval_loss': '1.5924e+00'},
+[92mINFO [0m:      	  8: {'eval_acc': '6.2309e-01', 'eval_loss': '1.1968e+00'},
+[92mINFO [0m:      	  9: {'eval_acc': '6.3064e-01', 'eval_loss': '1.2167e+00'},
+[92mINFO [0m:      	  10: {'eval_acc': '6.9947e-01', 'eval_loss': '9.7979e-01'},
+[92mINFO [0m:      	  11: {'eval_acc': '6.6202e-01', 'eval_loss': '1.1231e+00'},
+[92mINFO [0m:      	  12: {'eval_acc': '7.0489e-01', 'eval_loss': '9.8335e-01'},
+[92mINFO [0m:      	  13: {'eval_acc': '6.6250e-01', 'eval_loss': '1.0997e+00'},
+[92mINFO [0m:      	  14: {'eval_acc': '7.1463e-01', 'eval_loss': '9.3968e-01'},
+[92mINFO [0m:      	  15: {'eval_acc': '6.9559e-01', 'eval_loss': '9.9171e-01'},
+[92mINFO [0m:      	  16: {'eval_acc': '7.4702e-01', 'eval_loss': '8.2992e-01'},
+[92mINFO [0m:      	  17: {'eval_acc': '7.2899e-01', 'eval_loss': '8.7393e-01'},
+[92mINFO [0m:      	  18: {'eval_acc': '7.6282e-01', 'eval_loss': '7.5085e-01'},
+[92mINFO [0m:      	  19: {'eval_acc': '7.3718e-01', 'eval_loss': '8.1867e-01'},
+[92mINFO [0m:      	  20: {'eval_acc': '7.6856e-01', 'eval_loss': '7.2211e-01'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	ServerApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 0: {'accuracy': '2.4468e-02', 'loss': '3.8510e+00'},
+[92mINFO [0m:      	  1: {'accuracy': '1.4271e-01', 'loss': '3.4410e+00'},
+[92mINFO [0m:      	  2: {'accuracy': '1.9952e-01', 'loss': '3.2131e+00'},
+[92mINFO [0m:      	  3: {'accuracy': '3.1170e-01', 'loss': '2.3561e+00'},
+[92mINFO [0m:      	  4: {'accuracy': '5.0601e-01', 'loss': '1.6912e+00'},
+[92mINFO [0m:      	  5: {'accuracy': '4.4989e-01', 'loss': '1.9118e+00'},
+[92mINFO [0m:      	  6: {'accuracy': '5.2330e-01', 'loss': '1.5804e+00'},
+[92mINFO [0m:      	  7: {'accuracy': '5.3798e-01', 'loss': '1.5923e+00'},
+[92mINFO [0m:      	  8: {'accuracy': '6.2309e-01', 'loss': '1.1971e+00'},
+[92mINFO [0m:      	  9: {'accuracy': '6.3064e-01', 'loss': '1.2165e+00'},
+[92mINFO [0m:      	  10: {'accuracy': '6.9947e-01', 'loss': '9.8003e-01'},
+[92mINFO [0m:      	  11: {'accuracy': '6.6202e-01', 'loss': '1.1229e+00'},
+[92mINFO [0m:      	  12: {'accuracy': '7.0489e-01', 'loss': '9.8362e-01'},
+[92mINFO [0m:      	  13: {'accuracy': '6.6250e-01', 'loss': '1.0995e+00'},
+[92mINFO [0m:      	  14: {'accuracy': '7.1463e-01', 'loss': '9.4004e-01'},
+[92mINFO [0m:      	  15: {'accuracy': '6.9559e-01', 'loss': '9.9160e-01'},
+[92mINFO [0m:      	  16: {'accuracy': '7.4702e-01', 'loss': '8.3028e-01'},
+[92mINFO [0m:      	  17: {'accuracy': '7.2899e-01', 'loss': '8.7383e-01'},
+[92mINFO [0m:      	  18: {'accuracy': '7.6282e-01', 'loss': '7.5114e-01'},
+[92mINFO [0m:      	  19: {'accuracy': '7.3718e-01', 'loss': '8.1857e-01'},
+[92mINFO [0m:      	  20: {'accuracy': '7.6856e-01', 'loss': '7.2239e-01'}}
+[92mINFO [0m:      
+[36m(ClientAppActor pid=234344)[0m [2026-05-22 19:55:44,866 E 234344 234613] core_worker_process.cc:825: Failed to establish connection to the metrics exporter agent. Metrics will not be exported. Exporter agent status: RpcError: Running out of retries to initialize the metrics agent. rpc_code: 14[32m [repeated 5x across cluster][0m
+
+Saving final model to disk...
+
+
+============================================================
+Finished: 2026-05-22T19:57:13.726431
+Return code: 0

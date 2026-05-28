@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 0,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.3,
+      "learning-rate": 0.005,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_000/pyproject.toml"
+  },
+  {
+    "id": 1,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 100.0,
+      "learning-rate": 0.05,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_001/pyproject.toml"
+  },
+  {
+    "id": 2,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 5.0,
+      "learning-rate": 0.003,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_002/pyproject.toml"
+  },
+  {
+    "id": 3,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 5.0,
+      "learning-rate": 0.001,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_003/pyproject.toml"
+  },
+  {
+    "id": 4,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.5,
+      "learning-rate": 0.003,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_004/pyproject.toml"
+  },
+  {
+    "id": 5,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 1.0,
+      "learning-rate": 0.005,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_005/pyproject.toml"
+  },
+  {
+    "id": 6,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 100.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_006/pyproject.toml"
+  },
+  {
+    "id": 7,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 10.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_007/pyproject.toml"
+  },
+  {
+    "id": 8,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.1,
+      "learning-rate": 0.005,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_008/pyproject.toml"
+  },
+  {
+    "id": 9,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.3,
+      "learning-rate": 0.0005,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_009/pyproject.toml"
+  },
+  {
+    "id": 10,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 0.1,
+      "learning-rate": 0.005,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_010/pyproject.toml"
+  },
+  {
+    "id": 11,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 0.1,
+      "learning-rate": 0.0005,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_011/pyproject.toml"
+  },
+  {
+    "id": 12,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 1.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_012/pyproject.toml"
+  },
+  {
+    "id": 13,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 0.3,
+      "learning-rate": 0.005,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_013/pyproject.toml"
+  },
+  {
+    "id": 14,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 5.0,
+      "learning-rate": 0.005,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_014/pyproject.toml"
+  },
+  {
+    "id": 15,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.01,
+      "learning-rate": 0.005,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_015/pyproject.toml"
+  },
+  {
+    "id": 16,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 10.0,
+      "learning-rate": 0.001,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_016/pyproject.toml"
+  },
+  {
+    "id": 17,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 5.0,
+      "learning-rate": 0.005,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_017/pyproject.toml"
+  },
+  {
+    "id": 18,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 0.1,
+      "learning-rate": 0.001,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_018/pyproject.toml"
+  },
+  {
+    "id": 19,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 10.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_019/pyproject.toml"
+  },
+  {
+    "id": 20,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 0.1,
+      "learning-rate": 0.003,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_020/pyproject.toml"
+  },
+  {
+    "id": 21,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 100.0,
+      "learning-rate": 0.001,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_021/pyproject.toml"
+  },
+  {
+    "id": 22,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.3,
+      "learning-rate": 0.05,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_022/pyproject.toml"
+  },
+  {
+    "id": 23,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.01,
+      "learning-rate": 0.0005,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_023/pyproject.toml"
+  },
+  {
+    "id": 24,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.1,
+      "learning-rate": 0.01,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_024/pyproject.toml"
+  },
+  {
+    "id": 25,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.5,
+      "learning-rate": 0.003,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_025/pyproject.toml"
+  },
+  {
+    "id": 26,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.3,
+      "learning-rate": 0.01,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_026/pyproject.toml"
+  },
+  {
+    "id": 27,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 5.0,
+      "learning-rate": 0.001,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_027/pyproject.toml"
+  },
+  {
+    "id": 28,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 1.0,
+      "learning-rate": 0.003,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_028/pyproject.toml"
+  },
+  {
+    "id": 29,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 0.1,
+      "learning-rate": 0.001,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_029/pyproject.toml"
+  },
+  {
+    "id": 30,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 1.0,
+      "learning-rate": 0.001,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_030/pyproject.toml"
+  },
+  {
+    "id": 31,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 1.0,
+      "learning-rate": 0.05,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_031/pyproject.toml"
+  },
+  {
+    "id": 32,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 100.0,
+      "learning-rate": 0.001,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_032/pyproject.toml"
+  },
+  {
+    "id": 33,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.3,
+      "learning-rate": 0.05,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_033/pyproject.toml"
+  },
+  {
+    "id": 34,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.1,
+      "learning-rate": 0.001,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_034/pyproject.toml"
+  },
+  {
+    "id": 35,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.5,
+      "learning-rate": 0.003,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_035/pyproject.toml"
+  },
+  {
+    "id": 36,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 0.3,
+      "learning-rate": 0.0005,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_036/pyproject.toml"
+  },
+  {
+    "id": 37,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 100.0,
+      "learning-rate": 0.01,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_037/pyproject.toml"
+  },
+  {
+    "id": 38,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 100.0,
+      "learning-rate": 0.003,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_038/pyproject.toml"
+  },
+  {
+    "id": 39,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 1.0,
+      "learning-rate": 0.005,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_039/pyproject.toml"
+  },
+  {
+    "id": 40,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 0.1,
+      "learning-rate": 0.003,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_040/pyproject.toml"
+  },
+  {
+    "id": 41,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 10.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_041/pyproject.toml"
+  },
+  {
+    "id": 42,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 5.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_042/pyproject.toml"
+  },
+  {
+    "id": 43,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 0.5,
+      "learning-rate": 0.01,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_043/pyproject.toml"
+  },
+  {
+    "id": 44,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.3,
+      "learning-rate": 0.01,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_044/pyproject.toml"
+  },
+  {
+    "id": 45,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 0.5,
+      "learning-rate": 0.05,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_045/pyproject.toml"
+  },
+  {
+    "id": 46,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.3,
+      "learning-rate": 0.005,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_046/pyproject.toml"
+  },
+  {
+    "id": 47,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 1.0,
+      "learning-rate": 0.003,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_047/pyproject.toml"
+  },
+  {
+    "id": 48,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.5,
+      "learning-rate": 0.05,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_048/pyproject.toml"
+  },
+  {
+    "id": 49,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 10.0,
+      "learning-rate": 0.001,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_049/pyproject.toml"
+  },
+  {
+    "id": 50,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 5.0,
+      "learning-rate": 0.01,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_050/pyproject.toml"
+  },
+  {
+    "id": 51,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.01,
+      "learning-rate": 0.003,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_051/pyproject.toml"
+  },
+  {
+    "id": 52,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 5.0,
+      "learning-rate": 0.01,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_052/pyproject.toml"
+  },
+  {
+    "id": 53,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 1.0,
+      "learning-rate": 0.01,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_053/pyproject.toml"
+  },
+  {
+    "id": 54,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.5,
+      "learning-rate": 0.001,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_054/pyproject.toml"
+  },
+  {
+    "id": 55,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.5,
+      "learning-rate": 0.01,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_055/pyproject.toml"
+  },
+  {
+    "id": 56,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 0.01,
+      "learning-rate": 0.01,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_056/pyproject.toml"
+  },
+  {
+    "id": 57,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 0.3,
+      "learning-rate": 0.0005,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_057/pyproject.toml"
+  },
+  {
+    "id": 58,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.1,
+      "learning-rate": 0.01,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_058/pyproject.toml"
+  },
+  {
+    "id": 59,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.3,
+      "learning-rate": 0.01,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_059/pyproject.toml"
+  },
+  {
+    "id": 60,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.01,
+      "learning-rate": 0.05,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_060/pyproject.toml"
+  },
+  {
+    "id": 61,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.01,
+      "learning-rate": 0.01,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_061/pyproject.toml"
+  },
+  {
+    "id": 62,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 100.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_062/pyproject.toml"
+  },
+  {
+    "id": 63,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 10.0,
+      "learning-rate": 0.003,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_063/pyproject.toml"
+  },
+  {
+    "id": 64,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.5,
+      "learning-rate": 0.001,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_064/pyproject.toml"
+  },
+  {
+    "id": 65,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 5.0,
+      "learning-rate": 0.005,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_065/pyproject.toml"
+  },
+  {
+    "id": 66,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.01,
+      "learning-rate": 0.05,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_066/pyproject.toml"
+  },
+  {
+    "id": 67,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 1.0,
+      "learning-rate": 0.005,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_067/pyproject.toml"
+  },
+  {
+    "id": 68,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.1,
+      "learning-rate": 0.003,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_068/pyproject.toml"
+  },
+  {
+    "id": 69,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 10.0,
+      "learning-rate": 0.001,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_069/pyproject.toml"
+  },
+  {
+    "id": 70,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 0.1,
+      "learning-rate": 0.01,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_070/pyproject.toml"
+  },
+  {
+    "id": 71,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 5.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_071/pyproject.toml"
+  },
+  {
+    "id": 72,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 5.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_072/pyproject.toml"
+  },
+  {
+    "id": 73,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.5,
+      "learning-rate": 0.01,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_073/pyproject.toml"
+  },
+  {
+    "id": 74,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 0.01,
+      "learning-rate": 0.005,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_074/pyproject.toml"
+  },
+  {
+    "id": 75,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.01,
+      "learning-rate": 0.001,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_075/pyproject.toml"
+  },
+  {
+    "id": 76,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 1.0,
+      "learning-rate": 0.01,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_076/pyproject.toml"
+  },
+  {
+    "id": 77,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 10.0,
+      "learning-rate": 0.05,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_077/pyproject.toml"
+  },
+  {
+    "id": 78,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.5,
+      "learning-rate": 0.05,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_078/pyproject.toml"
+  },
+  {
+    "id": 79,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 100.0,
+      "learning-rate": 0.005,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_079/pyproject.toml"
+  },
+  {
+    "id": 80,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.3,
+      "learning-rate": 0.0005,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_080/pyproject.toml"
+  },
+  {
+    "id": 81,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.5,
+      "learning-rate": 0.05,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_081/pyproject.toml"
+  },
+  {
+    "id": 82,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 10.0,
+      "learning-rate": 0.001,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_082/pyproject.toml"
+  },
+  {
+    "id": 83,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 5.0,
+      "learning-rate": 0.003,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_083/pyproject.toml"
+  },
+  {
+    "id": 84,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.3,
+      "learning-rate": 0.003,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_084/pyproject.toml"
+  },
+  {
+    "id": 85,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.1,
+      "learning-rate": 0.003,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_085/pyproject.toml"
+  },
+  {
+    "id": 86,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.1,
+      "learning-rate": 0.001,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_086/pyproject.toml"
+  },
+  {
+    "id": 87,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 0.3,
+      "learning-rate": 0.001,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_087/pyproject.toml"
+  },
+  {
+    "id": 88,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.01,
+      "learning-rate": 0.003,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_088/pyproject.toml"
+  },
+  {
+    "id": 89,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 0.01,
+      "learning-rate": 0.005,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_089/pyproject.toml"
+  },
+  {
+    "id": 90,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 1.0,
+      "learning-rate": 0.05,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_090/pyproject.toml"
+  },
+  {
+    "id": 91,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 100.0,
+      "learning-rate": 0.005,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_091/pyproject.toml"
+  },
+  {
+    "id": 92,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.3,
+      "learning-rate": 0.0005,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_092/pyproject.toml"
+  },
+  {
+    "id": 93,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 10.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_093/pyproject.toml"
+  },
+  {
+    "id": 94,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 100.0,
+      "learning-rate": 0.005,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_094/pyproject.toml"
+  },
+  {
+    "id": 95,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 10.0,
+      "learning-rate": 0.001,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_095/pyproject.toml"
+  },
+  {
+    "id": 96,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.1,
+      "learning-rate": 0.05,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_096/pyproject.toml"
+  },
+  {
+    "id": 97,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 0.01,
+      "learning-rate": 0.0005,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_097/pyproject.toml"
+  },
+  {
+    "id": 98,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.5,
+      "learning-rate": 0.05,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_098/pyproject.toml"
+  },
+  {
+    "id": 99,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.1,
+      "learning-rate": 0.003,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_099/pyproject.toml"
+  },
+  {
+    "id": 100,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 100.0,
+      "learning-rate": 0.05,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_100/pyproject.toml"
+  },
+  {
+    "id": 101,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 5.0,
+      "learning-rate": 0.05,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_101/pyproject.toml"
+  },
+  {
+    "id": 102,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 5.0,
+      "learning-rate": 0.05,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_102/pyproject.toml"
+  },
+  {
+    "id": 103,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 100.0,
+      "learning-rate": 0.001,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_103/pyproject.toml"
+  },
+  {
+    "id": 104,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 0.5,
+      "learning-rate": 0.05,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_104/pyproject.toml"
+  },
+  {
+    "id": 105,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 100.0,
+      "learning-rate": 0.05,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_105/pyproject.toml"
+  },
+  {
+    "id": 106,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 10.0,
+      "learning-rate": 0.05,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_106/pyproject.toml"
+  },
+  {
+    "id": 107,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 1.0,
+      "learning-rate": 0.003,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_107/pyproject.toml"
+  },
+  {
+    "id": 108,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.1,
+      "learning-rate": 0.005,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_108/pyproject.toml"
+  },
+  {
+    "id": 109,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 0.3,
+      "learning-rate": 0.01,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_109/pyproject.toml"
+  },
+  {
+    "id": 110,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 5.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_110/pyproject.toml"
+  },
+  {
+    "id": 111,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 5.0,
+      "learning-rate": 0.005,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_111/pyproject.toml"
+  },
+  {
+    "id": 112,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 5.0,
+      "learning-rate": 0.003,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_112/pyproject.toml"
+  },
+  {
+    "id": 113,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 1.0,
+      "learning-rate": 0.05,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_113/pyproject.toml"
+  },
+  {
+    "id": 114,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 10.0,
+      "learning-rate": 0.001,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_114/pyproject.toml"
+  },
+  {
+    "id": 115,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 10.0,
+      "learning-rate": 0.05,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_115/pyproject.toml"
+  },
+  {
+    "id": 116,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 100.0,
+      "learning-rate": 0.003,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_116/pyproject.toml"
+  },
+  {
+    "id": 117,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 1.0,
+      "learning-rate": 0.005,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_117/pyproject.toml"
+  },
+  {
+    "id": 118,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.1,
+      "learning-rate": 0.0005,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_118/pyproject.toml"
+  },
+  {
+    "id": 119,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 0.01,
+      "learning-rate": 0.01,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_119/pyproject.toml"
+  },
+  {
+    "id": 120,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 10.0,
+      "learning-rate": 0.01,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_120/pyproject.toml"
+  },
+  {
+    "id": 121,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 1.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_121/pyproject.toml"
+  },
+  {
+    "id": 122,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 0.3,
+      "learning-rate": 0.003,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_122/pyproject.toml"
+  },
+  {
+    "id": 123,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 1.0,
+      "learning-rate": 0.01,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_123/pyproject.toml"
+  },
+  {
+    "id": 124,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 10.0,
+      "learning-rate": 0.05,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_124/pyproject.toml"
+  },
+  {
+    "id": 125,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 10.0,
+      "learning-rate": 0.01,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_125/pyproject.toml"
+  },
+  {
+    "id": 126,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 5.0,
+      "learning-rate": 0.001,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_126/pyproject.toml"
+  },
+  {
+    "id": 127,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 1.0,
+      "learning-rate": 0.001,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_127/pyproject.toml"
+  },
+  {
+    "id": 128,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 5.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_128/pyproject.toml"
+  },
+  {
+    "id": 129,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 0.01,
+      "learning-rate": 0.003,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_129/pyproject.toml"
+  },
+  {
+    "id": 130,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.1,
+      "learning-rate": 0.0005,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_130/pyproject.toml"
+  },
+  {
+    "id": 131,
+    "status": "pending",
+    "params": {
+      "num-clients": 20,
+      "alpha": 10.0,
+      "learning-rate": 0.0005,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_131/pyproject.toml"
+  },
+  {
+    "id": 132,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.5,
+      "learning-rate": 0.01,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_132/pyproject.toml"
+  },
+  {
+    "id": 133,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.01,
+      "learning-rate": 0.05,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_133/pyproject.toml"
+  },
+  {
+    "id": 134,
+    "status": "pending",
+    "params": {
+      "num-clients": 5,
+      "alpha": 0.01,
+      "learning-rate": 0.01,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_134/pyproject.toml"
+  },
+  {
+    "id": 135,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 100.0,
+      "learning-rate": 0.001,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_135/pyproject.toml"
+  },
+  {
+    "id": 136,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 100.0,
+      "learning-rate": 0.003,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_136/pyproject.toml"
+  },
+  {
+    "id": 137,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 1.0,
+      "learning-rate": 0.01,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_137/pyproject.toml"
+  },
+  {
+    "id": 138,
+    "status": "pending",
+    "params": {
+      "num-clients": 35,
+      "alpha": 5.0,
+      "learning-rate": 0.001,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_138/pyproject.toml"
+  },
+  {
+    "id": 139,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.5,
+      "learning-rate": 0.003,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_139/pyproject.toml"
+  },
+  {
+    "id": 140,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 0.5,
+      "learning-rate": 0.005,
+      "local-epochs": 1,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_140/pyproject.toml"
+  },
+  {
+    "id": 141,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.3,
+      "learning-rate": 0.0005,
+      "local-epochs": 7,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_141/pyproject.toml"
+  },
+  {
+    "id": 142,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 10.0,
+      "learning-rate": 0.003,
+      "local-epochs": 10,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_142/pyproject.toml"
+  },
+  {
+    "id": 143,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.01,
+      "learning-rate": 0.005,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_143/pyproject.toml"
+  },
+  {
+    "id": 144,
+    "status": "pending",
+    "params": {
+      "num-clients": 15,
+      "alpha": 0.01,
+      "learning-rate": 0.005,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_144/pyproject.toml"
+  },
+  {
+    "id": 145,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.01,
+      "learning-rate": 0.005,
+      "local-epochs": 3,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_145/pyproject.toml"
+  },
+  {
+    "id": 146,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 100.0,
+      "learning-rate": 0.001,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_146/pyproject.toml"
+  },
+  {
+    "id": 147,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.5,
+      "learning-rate": 0.005,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_147/pyproject.toml"
+  },
+  {
+    "id": 148,
+    "status": "pending",
+    "params": {
+      "num-clients": 10,
+      "alpha": 100.0,
+      "learning-rate": 0.05,
+      "local-epochs": 5,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_148/pyproject.toml"
+  },
+  {
+    "id": 149,
+    "status": "pending",
+    "params": {
+      "num-clients": 50,
+      "alpha": 0.3,
+      "learning-rate": 0.01,
+      "local-epochs": 2,
+      "num-server-rounds": 20,
+      "batch-size": 512,
+      "fraction-evaluate": 0.5
+    },
+    "result": null,
+    "toml_path": "configs/run_149/pyproject.toml"
+  }
+]
